@@ -1,0 +1,25 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6971ff15d6d0dcaec111a95f",
+  "test_message": "What are the main topics covered in the uploaded documents?",
+  "expected_purpose": "knowledge_base",
+  "timestamp": "2026-01-22T10:43:15.992066",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "I couldn't find information about the main topics covered in the uploaded documents in the knowledge base.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "additional_context": "The knowledge base may not contain documents covering this topic. Consider uploading relevant documents."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-13T08:52:44Z",
+      "documents_searched": 0
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"I couldn't find information about the main topics covered in the uploaded documents in the knowledge base.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"related_topics\": [],\n    \"additional_context\": \"The knowledge base may not contain documents covering this topic. Consider uploading relevant documents.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-13T08:52:44Z\",\n    \"documents_searched\": 0\n  }\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6971ff15d6d0dcaec111a95f",
+  "agent_purpose": "research",
+  "description": "Returns comprehensive answers with source citations, document excerpts, confidence scores, and related topics from the knowledge base",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "related_topics": [
+        "any"
+      ],
+      "additional_context": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "documents_searched": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "I couldn't find information about the main topics covered in the uploaded documents in the knowledge base.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "additional_context": "The knowledge base may not contain documents covering this topic. Consider uploading relevant documents."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-13T08:52:44Z",
+      "documents_searched": 0
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-22T10:43:15.993150",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "I couldn't find information about the main topics covered in the uploaded documents in the knowledge base.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "additional_context": "The knowledge base may not contain documents covering this topic. Consider uploading relevant documents."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-13T08:52:44Z",
+      "documents_searched": 0
+    }
+  },
+  "test_passed": true
+}
